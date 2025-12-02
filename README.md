@@ -205,7 +205,8 @@ This project demonstrates a simplified version of federated learning for educati
 ---
 
 **Group 4 Members:**
-- Sarah Aljonubi (ska7048@nyu.edu)
-- Nitin Mohan (nm5029@nyu.edu)
-- Arun Channaraju (ac11937@nyu.edu)
-- Srishti Arora (sa9051@nyu.edu)
+- Sarah Aljonubi 
+- Nitin Mohan 
+- Arun Channaraju 
+- Srishti Arora 
+
